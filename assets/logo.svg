@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Taller de Joyería Martin: diamante">
+  <title>Taller de Joyería Martin</title>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DFA2"/><stop offset="1" stop-color="#C9A24B"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBEFC4"/><stop offset="1" stop-color="#D9B764"/></linearGradient>
+    <linearGradient id="g3" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2C27A"/><stop offset="1" stop-color="#9C7A2E"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C9A24B"/><stop offset="1" stop-color="#7A5C1E"/></linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8CF8A"/><stop offset="1" stop-color="#8A6A25"/></linearGradient>
+    <linearGradient id="g6" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B38B38"/><stop offset="1" stop-color="#6B4F18"/></linearGradient>
+  </defs>
+  <g stroke="#0C0B0A" stroke-width="1.2" stroke-linejoin="round">
+    <polygon points="5,38 30,10 42,38" fill="url(#g1)"/>
+    <polygon points="30,10 90,10 78,38 42,38" fill="url(#g2)"/>
+    <polygon points="90,10 115,38 78,38" fill="url(#g3)"/>
+    <polygon points="5,38 42,38 60,92" fill="url(#g4)"/>
+    <polygon points="42,38 78,38 60,92" fill="url(#g5)"/>
+    <polygon points="78,38 115,38 60,92" fill="url(#g6)"/>
+  </g>
+</svg>
